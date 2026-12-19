@@ -1,0 +1,15 @@
+# Optional Render Blueprint. You can also create the service by hand
+# (see README) — either way, set BOT_TOKEN in the Render dashboard.
+services:
+  - type: web
+    name: sticktap-coins-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false # prompted in dashboard, never stored in git
+      - key: NODE_VERSION
+        value: "22"

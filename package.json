@@ -1,0 +1,1 @@
+{"description":"Free-tier backend for the StickTap Coins Telegram mini game (player state, stats, leaderboard, referrals). Zero dependencies.","engines":{"node":">=18"},"main":"server.js","name":"sticktap-coins-backend","private":true,"scripts":{"dev":"node --watch server.js","start":"node server.js","test":"node test.js"},"version":"1.0.0"}
